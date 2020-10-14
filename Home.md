@@ -2,6 +2,7 @@ Welcome to the Github_RogerFont_2B wiki!
 
 ### Text testing
 
+[See list of available servers](List)
 
 ## Supported versions:
 
