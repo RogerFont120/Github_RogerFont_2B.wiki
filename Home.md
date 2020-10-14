@@ -4,6 +4,8 @@ Welcome to the Github_RogerFont_2B wiki!
 
 [See list of available servers](List)
 
+[See downloads for mods, plugins, etc.](Downloads)
+
 ## Supported versions:
 
 * 1.12.2
