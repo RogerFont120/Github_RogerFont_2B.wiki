@@ -1,1 +1,1 @@
-[Pixelmon Official Page]<https://reforged.gg/>
+[Pixelmon Official Page](https://reforged.gg/)
